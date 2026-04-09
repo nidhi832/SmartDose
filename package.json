@@ -1,0 +1,15 @@
+{
+  "name": "smartdose-local-system",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix apps/caregiver && npm install --prefix apps/device",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix apps/caregiver\" \"npm run dev --prefix apps/device\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:caregiver": "npm run dev --prefix apps/caregiver",
+    "dev:device": "npm run dev --prefix apps/device"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

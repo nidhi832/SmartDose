@@ -1,0 +1,86 @@
+{
+  "caregivers": [
+    {
+      "id": "c1",
+      "email": "admin@smartdose.com",
+      "password": "1234"
+    },
+    {
+      "id": "BdRu5H5P",
+      "email": "abhi100406adiga@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "patients": [
+    {
+      "id": "BE58V9Ta",
+      "name": "Aakash"
+    },
+    {
+      "id": "_5Oh9-Mb",
+      "name": "Desai"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "GQCnPQE8",
+      "patient_id": "BE58V9Ta",
+      "medicine_name": "Paracitamol",
+      "time": "09:30",
+      "period": "morning",
+      "compartment": 6,
+      "dosage": 1,
+      "status": "missed",
+      "pills_remaining": 30,
+      "last_triggered_date": "2026-04-09",
+      "last_triggered_at": "2026-04-09T04:00:00.025Z"
+    },
+    {
+      "id": "Jk1O2k7U",
+      "patient_id": "_5Oh9-Mb",
+      "medicine_name": "abhiraam",
+      "time": "09:30",
+      "period": "morning",
+      "compartment": 5,
+      "dosage": 1,
+      "status": "missed",
+      "pills_remaining": 30,
+      "last_triggered_date": "2026-04-09",
+      "last_triggered_at": "2026-04-09T04:00:00.025Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "AuloTZU-",
+      "created_at": "2026-04-09T03:55:21.071Z",
+      "schedule_id": "R8gAy55d",
+      "patient_id": "p1",
+      "event": "taken",
+      "details": "John Doe marked abhiraam as taken"
+    },
+    {
+      "id": "A-ImLHoC",
+      "created_at": "2026-04-09T04:00:02.615Z",
+      "schedule_id": "GQCnPQE8",
+      "patient_id": "BE58V9Ta",
+      "event": "missed",
+      "details": "Aakash marked Paracitamol as missed"
+    },
+    {
+      "id": "Zc4y68Ab",
+      "created_at": "2026-04-09T04:00:06.542Z",
+      "schedule_id": "Jk1O2k7U",
+      "patient_id": "BE58V9Ta",
+      "event": "missed",
+      "details": "Aakash marked abhiraam as missed"
+    }
+  ],
+  "device": {
+    "online": true,
+    "lid_state": "closed",
+    "last_seen": "2026-04-09T04:26:50.774Z"
+  },
+  "meta": {
+    "last_reset_date": "2026-04-09"
+  }
+}
